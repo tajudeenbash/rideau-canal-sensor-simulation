@@ -1,0 +1,8 @@
+[
+  {"location":"Dow's Lake","timestamp":"2026-12-11T12:00:10Z","iceThickness":32,"surfaceTemperature":-4,"snowAccumulation":2,"externalTemperature":-8},
+  {"location":"Dow's Lake","timestamp":"2026-12-11T12:02:10Z","iceThickness":34,"surfaceTemperature":-2,"snowAccumulation":4,"externalTemperature":-6},
+  {"location":"Fifth Avenue","timestamp":"2026-12-11T12:00:10Z","iceThickness":26,"surfaceTemperature":-1,"snowAccumulation":3,"externalTemperature":-5},
+  {"location":"Fifth Avenue","timestamp":"2026-12-11T12:02:10Z","iceThickness":28,"surfaceTemperature":0,"snowAccumulation":5,"externalTemperature":-3},
+  {"location":"NAC","timestamp":"2026-12-11T12:00:10Z","iceThickness":22,"surfaceTemperature":1,"snowAccumulation":1,"externalTemperature":-2},
+  {"location":"NAC","timestamp":"2026-12-11T12:02:10Z","iceThickness":24,"surfaceTemperature":2,"snowAccumulation":2,"externalTemperature":0}
+]
