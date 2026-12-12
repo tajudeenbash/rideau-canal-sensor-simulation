@@ -25,8 +25,30 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install azure-iot-device python-dotenv
 
 ## Configuration
-Create a local .env file with your Azure IoT device connection settings. Never publish credentials.
+## Configuration
 
+Create a `.env` file in the project root directory with the following environment variables:
+
+```env
+DOWS_LAKE_CONNECTION_STRING=your_device_connection_string
+FIFTH_AVENUE_CONNECTION_STRING=your_device_connection_string
+NAC_CONNECTION_STRING=your_device_connection_string
+```
+
+Obtain the individual device connection strings from Azure IoT Hub under Device Management > Devices.
+
+Ensure that `.env` is excluded from Git using `.gitignore`. Never publish actual connection strings or access keys.
+
+## Simulation Behaviour
+
+- Monitoring locations: 3
+- Reporting interval: 10 seconds
+- Simulation duration: Approximately 30 minutes
+- Readings per device: 181
+- Maximum total messages: 543
+- Local output: `data/sensor_readings.jsonl`
+
+Press Ctrl+C to stop the simulator early.
 ## Run the Simulator
 
 .\.venv\Scripts\python.exe azure_simulator.py
